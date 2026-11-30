@@ -169,6 +169,7 @@ submission/bot.zip         the uploaded file
 submission/verify-log.txt  ZIP check: contents, SHA256, matches under the organiser engine on Python 3.11
 reproduce/                 previous champion + build.py that rebuilds bot.py exactly
 evaluation/                scripts that compute the tables + raw records of the final-day runs
+docs/report.pdf             submitted report (PDF)
 docs/full-lab-log.md       complete evidence log of the final day (every run and candidate)
 docs/code-review.md        independent review of the final changes and stress results
 history/                   earlier versions of the bot, 6-14 Nov, with their real file dates
