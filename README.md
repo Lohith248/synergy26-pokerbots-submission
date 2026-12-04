@@ -1,6 +1,6 @@
 # Synergy'26 Pokerbots: our Discard Hold'em bot
 
-This repository holds our final bot for the Synergy'26 Pokerbots competition, how it works, and how we chose it. It also includes the match data and scripts needed to check every number below.
+This repository holds our final bot for the Synergy'26 Pokerbots competition, how it works, and how we chose it. It finished fourth. We were a team of two. It also includes the match data and scripts needed to check every number below.
 
 | | |
 |---|---|
